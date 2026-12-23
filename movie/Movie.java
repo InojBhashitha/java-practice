@@ -7,9 +7,7 @@ class Movie {
     Movie(String title, int minutes) {
 
         if (minutes <= 0) {
-            this.minutes = Integer.valueOf("please enter correct runtime");
-            return;
-
+            System.out.println("please enter valid runtime");
         }
         this.title = title;
         this.minutes = minutes;
