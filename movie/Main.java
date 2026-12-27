@@ -1,17 +1,22 @@
-package movie;
+
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
 
 public class Main {
 
     public static void main(String[] args) {
 
-        Movie movie = new Movie("tenet", 100);
+        Watchlist watchlist = new Watchlist();
 
-        Movie movie2 = new Movie("tenet", 100);
+        watchlist.addMovie(new Movie("Tenet", 110));
+        watchlist.addMovie(new Movie("Titanic", 120));
+        watchlist.addMovie(new Movie("DeathNote", 190));
 
-        System.out.println(movie);
-        System.out.println(movie2);
-
-        System.out.println(movie.equals(movie2));
+        for (Movie m : watchlist.getMovies()) {
+    System.out.println(m);
+}
 
     }
 
